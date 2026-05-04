@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Alumni en MINUSV | CREO FUSADES</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> <!-- Enlaza al mismo CSS -->
+</head>
+<body>
+
+    <!-- Cursor personalizado -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navegación -->
+    <header id="header" class="scrolled"> <!-- Scrolled por defecto para páginas internas -->
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo-creo.png" alt="Logo CREO FUSADES">
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html#inicio" class="nav-link"><span>01</span> Inicio</a></li>
+                    <li><a href="index.html#nosotros" class="nav-link"><span>02</span> Nosotros</a></li>
+                    <li><a href="index.html#actividades" class="nav-link"><span>03</span> Actividades</a></li>
+                    <li><a href="index.html#comunidad" class="nav-link cta-nav">Únete →</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#actividades">Actividades</a></li>
+                <li><a href="index.html#comunidad">Únete</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="subpage-header">
+        <div class="hero-noise"></div>
+        <div class="container">
+            <div class="section-eyebrow light">Red Alumni</div>
+            <h1>Delegación CREO en <em>MINUSV</em></h1>
+            <p>Fortaleciendo el liderazgo, pensamiento crítico y participación de nuestra comunidad en espacios de análisis global.</p>
+        </div>
+    </section>
+
+    <!-- Contenido del Artículo y Galería -->
+    <section class="article-section">
+        <div class="container">
+            <a href="index.html#actividades" class="back-link"><i class="fas fa-arrow-left"></i> Volver a Actividades</a>
+            
+            <div class="article-layout">
+                <!-- Columna de Texto -->
+                <div class="article-content">
+                    <p class="lead-text">Presentamos a nuestra delegación de la Red Alumni de CREO que participará en el Modelo Interuniversitario de Naciones Unidas de El Salvador (MINUSV), representando a México 🇲🇽.</p>
+                    
+                    <p>Desde CREO, acompañamos a los miembros de nuestra Red Alumni en su proceso de formación, conectándolos con experiencias que fortalecen su liderazgo, su pensamiento crítico y su participación en espacios de análisis y debate.</p>
+                    
+                    <p>Como parte de su preparación, cada delegado elaboró su documento de posición, un ejercicio que implica investigación, análisis y construcción de postura frente a desafíos globales.</p>
+                    
+                    <p>Este proceso les permite llegar al modelo con mayor claridad, criterio y capacidad de argumentación.</p>
+                    
+                    <p>Agradecemos al Modelo Interuniversitario de Naciones Unidas de El Salvador (MINUSV) por abrir estos espacios que contribuyen a la formación de nuestra Red Alumni.</p>
+                    
+                    <!-- Caja de Delegados -->
+                    <div class="delegation-box">
+                        <h3><i class="fas fa-users"></i> Delegación CREO</h3>
+                        <ul>
+                            <li>Iliana Orellana</li>
+                            <li>Kevin Adonay Arévalo Cristales</li>
+                            <li>Jennifer Flores</li>
+                            <li>Nelson Pleitez</li>
+                            <li>Kevin Alexander Mejía Navidad</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Columna del Carrusel/Galería -->
+                <div class="article-gallery-container">
+                    <div class="gallery-carousel">
+                        <img src="minusv.jpg" alt="Delegación MINUSV" class="gallery-slide active">
+                        <img src="part1.jpg" alt="Delegación MINUSV Parte 1" class="gallery-slide">
+                        <img src="part2.jpg" alt="Delegación MINUSV Parte 2" class="gallery-slide">
+                        <img src="part3.jpg" alt="Delegación MINUSV Parte 3" class="gallery-slide">
+                        <img src="part4.jpg" alt="Delegación MINUSV Parte 4" class="gallery-slide">
+                        <img src="part5.jpg" alt="Delegación MINUSV Parte 5" class="gallery-slide">
+                        
+                        <div class="gallery-controls">
+                            <button id="gal-prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                            <button id="gal-next" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-bottom">
+                <p>&copy; 2024 CREO FUSADES — El Salvador. Todos los derechos reservados.</p>
+                <p>Un programa de <a href="https://fusades.org" target="_blank">FUSADES</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
